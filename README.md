@@ -59,15 +59,23 @@ The primary analysis is contained in:
 
 * **`online-retail-mekeme-bedjoko (1).ipynb`**
 
-Typical steps within the notebook include:
+The notebook contains:
 
-1. **Loading the dataset**
-2. **Preprocessing & cleaning**
-3. **Exploratory data analysis (EDA)**
-4. **Visualizations of key metrics**
-5. **Summary of preliminary findings**
+1. **Loading and cleaning**: removal of rows without `CustomerID` and of cancellations (negative quantities), `TotalCost` feature.
+2. **RFM features**: Recency, Frequency and Monetary value for each customer.
+3. **Classification**: a Random Forest predicts whether a customer will be high value over the **next 3 months**.
+4. **Market basket analysis**: association rules with Apriori (support, confidence, lift) on French invoices.
 
-⚠️ *Exact content should be reviewed directly in the notebook.*
+### Data leakage fix (December 2026)
+
+The first version labelled a customer as high value when their total spend (`Monetary`) was above the median, and then used `Monetary` as an input feature. The model could read the answer, so its 100% accuracy was meaningless.
+
+The model now uses a **time-based split**: features come only from purchases made before a cutoff date (3 months before the end of the data), and the target is the spend over the following 3 months. Results on the test set:
+
+| Metric | Value |
+|---|---|
+| Accuracy | 0.68 (baseline: always predicting the majority class = 0.50) |
+| ROC AUC | 0.76 |
 
 ---
 
@@ -109,11 +117,11 @@ cd online-retail
 
 ### 3. Install Dependencies
 
-Identify required Python libraries by examining the import statements in the notebook, then install them, for example:
-
 ```bash
-pip install pandas numpy matplotlib seaborn
+pip install pandas numpy matplotlib seaborn scikit-learn mlxtend openpyxl tabulate
 ```
+
+The notebook reads the data from Kaggle (`/kaggle/input/online-retail/`) or, locally, from `Online Retail.xlsx` placed next to the notebook (UCI Machine Learning Repository, Online Retail dataset).
 
 ### 4. Run All Cells
 
