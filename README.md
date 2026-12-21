@@ -64,7 +64,7 @@ The notebook contains:
 1. **Loading and cleaning**: removal of rows without `CustomerID` and of cancellations (negative quantities), `TotalCost` feature.
 2. **RFM features**: Recency, Frequency and Monetary value for each customer.
 3. **Classification**: a Random Forest predicts whether a customer will be high value over the **next 3 months**.
-4. **Market basket analysis**: association rules with Apriori (support, confidence, lift) on French invoices.
+4. **Market basket analysis**: association rules with Apriori (support, confidence, lift) on French invoices, after removing non-product lines (postage, carriage, fees, discounts). Example: customers who buy red spotty paper plates also buy the matching cups in 96% of cases (lift 6.7).
 
 ### Data leakage fix (December 2026)
 
