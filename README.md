@@ -1,6 +1,6 @@
 ---
 
-# 🛍️ Online Retail Data Analysis
+# Online Retail Data Analysis
 
 This repository contains an **exploratory data analysis project** focused on the *Online Retail* transactional dataset. The dataset comes from a retail business and includes detailed transaction records for sales over a specified period.
 
@@ -8,7 +8,7 @@ The analysis is implemented in a **Jupyter Notebook** (`online-retail-mekeme-bed
 
 ---
 
-## 📌 Project Overview
+## Project Overview
 
 This project aims to explore and analyze online retail transaction data to extract meaningful insights on:
 
@@ -21,7 +21,7 @@ The core data analysis tasks include **data cleaning, visualization, and explora
 
 ---
 
-## 📊 Dataset Description
+## Dataset Description
 
 The dataset analyzed in this project is based on the **Online Retail dataset**, which is a common dataset used in retail analytics and machine learning projects. It contains transactional data for a UK-based online retail business and includes the following columns:
 
@@ -41,7 +41,7 @@ This dataset covers transactions occurring between December 1, 2010, and Decembe
 
 ---
 
-## 🧠 Objectives
+## Objectives
 
 This analysis project focuses on:
 
@@ -53,7 +53,7 @@ This analysis project focuses on:
 
 ---
 
-## 📓 Notebook Contents
+## Notebook Contents
 
 The primary analysis is contained in:
 
@@ -79,7 +79,7 @@ The model now uses a **time-based split**: features come only from purchases mad
 
 ---
 
-## 🛠️ Key Features
+## Key Features
 
 This project demonstrates:
 
@@ -91,7 +91,7 @@ This project demonstrates:
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
 online-retail/
@@ -101,7 +101,7 @@ online-retail/
 
 ---
 
-## 🚀 How to Run This Analysis
+## How to Run This Analysis
 
 ### 1. Clone the repository
 
@@ -129,14 +129,14 @@ Execute the notebook cells sequentially to reproduce the analysis.
 
 ---
 
-## 👤 Author
+## Author
 
 **Mike Bedjoko**
 GitHub: [https://github.com/mbedjoko](https://github.com/mbedjoko)
 
 ---
 
-## 📌 Notes
+## Notes
 
 This project is suitable as a **portfolio piece** for data science, business analytics, or retail analytics roles.
 Possible future improvements include:
