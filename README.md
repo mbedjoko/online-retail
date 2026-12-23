@@ -4,7 +4,7 @@
 
 This repository contains an **exploratory data analysis project** focused on the *Online Retail* transactional dataset. The dataset comes from a retail business and includes detailed transaction records for sales over a specified period.
 
-The analysis is implemented in a **Jupyter Notebook** (`online-retail-mekeme-bedjoko (1).ipynb`) and can be used for insights into sales trends, customer behavior, and retail performance.
+The analysis is implemented in a **Jupyter Notebook** (`online-retail-analysis.ipynb`) and can be used for insights into sales trends, customer behavior, and retail performance.
 
 ---
 
@@ -18,6 +18,18 @@ This project aims to explore and analyze online retail transaction data to extra
 * Market segmentation and geography-based patterns
 
 The core data analysis tasks include **data cleaning, visualization, and exploratory analysis**.
+
+---
+
+## Key Results
+
+* **397,924 clean rows** kept out of 541,909 after removing rows without a customer and cancellations.
+* A Random Forest predicts which customers will be high value over the next 3 months with **68% accuracy** (baseline 50%) and a ROC AUC of **0.76**.
+* On French invoices, customers who buy red spotty paper plates also buy the matching cups in **96% of cases** (lift 6.7).
+
+![Feature importance](images/feature_importance.png)
+
+![Association rules](images/association_rules.png)
 
 ---
 
@@ -57,7 +69,7 @@ This analysis project focuses on:
 
 The primary analysis is contained in:
 
-* **`online-retail-mekeme-bedjoko (1).ipynb`**
+* **`online-retail-analysis.ipynb`**
 
 The notebook contains:
 
@@ -95,7 +107,8 @@ This project demonstrates:
 
 ```
 online-retail/
-├── online-retail-mekeme-bedjoko (1).ipynb
+├── images/
+├── online-retail-analysis.ipynb
 └── README.md
 ```
 
@@ -113,7 +126,7 @@ cd online-retail
 ### 2. Open the notebook
 
 * Launch **Jupyter Notebook** or **JupyterLab**
-* Open `online-retail-mekeme-bedjoko (1).ipynb`
+* Open `online-retail-analysis.ipynb`
 
 ### 3. Install Dependencies
 
